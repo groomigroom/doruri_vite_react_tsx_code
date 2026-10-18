@@ -49,7 +49,7 @@ ARTMS art
 Red Velvet red
 지코
 프로미스나인
-코르티스
+CORTIS
 
 고유 페이지
 이벤트 e
